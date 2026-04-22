@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>AZMaster | Платформа для будущих профессионалов</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <div class="logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span class="logo-az">AZ</span><span class="logo-master">Master</span>
+                </div>
+                
+                <nav class="nav">
+                    <a href="#hero" class="nav__link">Главная</a>
+                    <a href="#results" class="nav__link">Результаты</a>
+                    <a href="#program" class="nav__link">Программа</a>
+                    <a href="#teacher" class="nav__link">Преподаватель</a>
+                    <a href="#reviews" class="nav__link">Отзывы</a>
+                    <a href="#pricing" class="nav__link">Тарифы</a>
+                </nav>
+                
+                <div class="header__actions">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Тёмная тема">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="btn btn-primary header__btn">Записаться</button>
+                </div>
+                
+                <button class="burger" id="burgerBtn">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+        
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#hero" class="mobile-menu__link">Главная</a>
+            <a href="#results" class="mobile-menu__link">Результаты</a>
+            <a href="#program" class="mobile-menu__link">Программа</a>
+            <a href="#teacher" class="mobile-menu__link">Преподаватель</a>
+            <a href="#reviews" class="mobile-menu__link">Отзывы</a>
+            <a href="#pricing" class="mobile-menu__link">Тарифы</a>
+            <button class="btn btn-primary mobile-menu__btn">Записаться</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="hero">
+            <div class="container">
+                <div class="hero__grid">
+                    <div class="hero__content">
+                        <div class="hero__badge">
+                            <i class="fas fa-star"></i> Онлайн-курс №1 в 2026
+                        </div>
+                        <h1 class="hero__title">Стань <br><span class="gradient-text">профессионалом</span><br>за 4 недели</h1>
+                        <p class="hero__desc">
+                            Практический курс для тех, кто хочет освоить востребованную профессию с нуля и начать зарабатывать. 
+                            <br>120+ часов практики, реальные кейсы и поддержка ментора.
+                        </p>
+                        
+                        <div class="timer-wrapper">
+                            <div class="timer-title">🔥 До старта потока осталось:</div>
+                            <div class="timer" id="countdown">
+                                <div class="timer-block"><span id="days">00</span><span>дней</span></div>
+                                <div class="timer-block"><span id="hours">00</span><span>часов</span></div>
+                                <div class="timer-block"><span id="minutes">00</span><span>минут</span></div>
+                                <div class="timer-block"><span id="seconds">00</span><span>секунд</span></div>
+                            </div>
+                        </div>
+
+                        <div class="hero__stats" id="statsCounter">
+                            <div><i class="fas fa-users"></i> <span class="count-num" data-target="5234">0</span>+ учеников</div>
+                            <div><i class="fas fa-clock"></i> Доступ навсегда</div>
+                            <div><i class="fas fa-certificate"></i> Диплом гос.образца</div>
+                        </div>
+                        <div class="hero__buttons">
+                            <button class="btn btn-primary btn-large open-modal-btn">Начать обучение <i class="fas fa-arrow-right"></i></button>
+                            <button class="btn btn-outline btn-large open-modal-btn">Скачать программу</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="problems">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Почему мы?</span>
+                    <h2 class="section-title">Превращаем <span class="gradient-text">проблемы</span> в возможности</h2>
+                </div>
+                <div class="problems__grid">
+                    <div class="problem-card">
+                        <div class="problem-card__icon"><i class="fas fa-hourglass-half"></i></div>
+                        <h3>Нет времени</h3>
+                        <p>Короткие уроки по 15-20 минут, учитесь в удобном темпе из любой точки мира.</p>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-card__icon"><i class="fas fa-question-circle"></i></div>
+                        <h3>Нет практики</h3>
+                        <p>80% времени — реальные проекты, кейсы и задания от топовых экспертов.</p>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-card__icon"><i class="fas fa-chart-line"></i></div>
+                        <h3>Нет результата</h3>
+                        <p>Четкая система + проверка домашних заданий = гарантированный рост навыков.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="results" id="results">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Чему вы научитесь</span>
+                    <h2 class="section-title">Конкретные <span class="gradient-text">навыки</span> для работы</h2>
+                </div>
+                <div class="results__grid results__grid--balanced">
+                    <div class="result-card"><i class="fas fa-code"></i> Писать чистый код</div>
+                    <div class="result-card"><i class="fas fa-database"></i> Работать с базами данных</div>
+                    <div class="result-card"><i class="fas fa-cloud-upload-alt"></i> Деплоить проекты</div>
+                    <div class="result-card"><i class="fas fa-users"></i> Работать в команде</div>
+                    <div class="result-card"><i class="fas fa-chart-line"></i> Анализировать метрики</div>
+                    <div class="result-card"><i class="fas fa-mobile-alt"></i> Создавать адаптивный дизайн</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="program" id="program">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Обучение шаг за шагом</span>
+                    <h2 class="section-title">Программа <span class="gradient-text">курса</span></h2>
+                </div>
+                <div class="accordion" id="accordion">
+                    <div class="accordion-item">
+                        <div class="accordion-header">Модуль 1. Введение и инструменты <i class="fas fa-chevron-down"></i></div>
+                        <div class="accordion-content">
+                            <p>В этом модуле вы познакомитесь с основами современной веб-разработки. Мы установим все необходимые инструменты: Visual Studio Code, Git, Node.js. Вы научитесь работать с терминалом (командной строкой), освоите базовые команды Git для контроля версий и создадите свой первый проект "Hello World".</p>
+                            <p><strong>Результат:</strong> Настроенное рабочее окружение и понимание того, как профессиональные разработчики управляют своим кодом.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <div class="accordion-header">Модуль 2. Frontend: HTML, CSS, JS <i class="fas fa-chevron-down"></i></div>
+                        <div class="accordion-content">
+                            <p>Вы изучите три кита фронтенда: структуру страниц (HTML), стилизацию (CSS) и интерактивность (JavaScript). Мы разберем адаптивную верстку с помощью Flexbox и Grid, создадим анимации, научимся работать с DOM и событиями.</p>
+                            <p><strong>Результат:</strong> Вы сможете сверстать любой макет и добавить на сайт интерактивные элементы (слайдеры, табы, формы).</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <div class="accordion-header">Модуль 3. Backend и базы данных <i class="fas fa-chevron-down"></i></div>
+                        <div class="accordion-content">
+                            <p>Погружение в серверную разработку: Node.js и Express для создания API. Вы научитесь подключать базы данных (MongoDB), создавать модели данных, реализовывать регистрацию и авторизацию пользователей, а также обеспечивать безопасность приложения.</p>
+                            <p><strong>Результат:</strong> Полноценное веб-приложение с серверной логикой и хранением данных.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <div class="accordion-header">Модуль 4. Дипломный проект <i class="fas fa-chevron-down"></i></div>
+                        <div class="accordion-content">
+                            <p>Финальный этап — создание собственного проекта от идеи до деплоя. Вы выберете тему (интернет-магазин, блог, дашборд), напишете код, подключите базу данных и разместите проект на хостинге. Защита перед комиссией с разбором кода.</p>
+                            <p><strong>Результат:</strong> Готовое портфолио, которое можно показывать работодателям.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+<!-- Преподаватель -->
+<section class="teacher" id="teacher">
+    <div class="container">
+        <div class="teacher__wrapper">
+            <div class="teacher__schema-block">
+                <div class="schema-steps">
+                    <div class="schema-step" data-info="Основа веб-разработки">HTML/CSS <i class="fas fa-arrow-right"></i></div>
+                    <div class="schema-step" data-info="Динамика и интерактив">JavaScript <i class="fas fa-arrow-right"></i></div>
+                    <div class="schema-step" data-info="Современный UI/UX">React <i class="fas fa-arrow-right"></i></div>
+                    <div class="schema-step" data-info="Серверная часть">Node.js <i class="fas fa-arrow-right"></i></div>
+                    <div class="schema-step" data-info="Ваше портфолио">Дипломный проект</div>
+                </div>
+                <div class="schema-info" id="schemaInfo">📖 Нажмите на любой этап</div>
+            </div>
+            <div class="teacher__info">
+                <span class="section-tag">Эксперт</span>
+                <h2>Мирзахидова Азиза</h2>
+                <p class="teacher__title">Ведущий разработчик в ATech, 10 лет опыта, 1500+ выпускников</p>
+                <ul class="teacher__list">
+                    <li><i class="fas fa-check-circle"></i> Спикер международных конференций</li>
+                    <li><i class="fas fa-check-circle"></i> Автор 3 книг по веб-разработке</li>
+                    <li><i class="fas fa-check-circle"></i> Ментор в Z Community</li>
+                </ul>
+                <button class="btn btn-primary open-modal-btn">Задать вопрос эксперту</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="reviews" id="reviews">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">Социальное доказательство</span>
+            <h2 class="section-title">Что говорят <span class="gradient-text">наши студенты</span></h2>
+        </div>
+        <div class="reviews__grid">
+            <div class="review-card">
+                <div class="review-stars">⭐️⭐️⭐️⭐️⭐️</div>
+                <p>“После курса я сменила работу и увеличила доход в 2 раза! Спасибо AZMaster за поддержку и крутые материалы.”</p>
+                <h4>- Майя С.</h4>
+            </div>
+            <div class="review-card">
+                <div class="review-stars">⭐️⭐️⭐️⭐️⭐️</div>
+                <p>“Лучший курс, на котором я был. Все четко, структурировано и с реальными кейсами. Огромный плюс — проверка домашек.”</p>
+                <h4>- Илгиз К.</h4>
+            </div>
+            <div class="review-card">
+                <div class="review-stars">⭐️⭐️⭐️⭐️⭐️</div>
+                <p>“Огромное спасибо AZMaster! За 4 недели я почувствовала себя уверенным специалистом. Уже получила оффер!”</p>
+                <h4>- Асема К.</h4>
+            </div>
+            <div class="review-card">
+                <div class="review-stars">⭐️⭐️⭐️⭐️⭐️</div>
+                <p>“Курс дал мне мощный старт в IT. Материалы очень качественные, а поддержка в чате просто огонь. Рекомендую!”</p>
+                <h4>- Баястан А.</h4>
+            </div>
+            <div class="review-card">
+                <div class="review-stars">⭐️⭐️⭐️⭐️⭐️</div>
+                <p>“Материалы остаются навсегда, отличный чат с кураторами. Всем советую, особенно новичкам!”</p>
+                <h4>- Анжелла С.</h4>
+            </div>
+            <div class="review-card">
+                <div class="review-stars">⭐️⭐️⭐️⭐️⭐️</div>
+                <p>“Долго не решался начать, но после первого же модуля понял — это моё! Преподаватель объясняет сложные вещи простым языком. Огромное спасибо за веру в меня!”</p>
+                <h4>- Байтур Ж.</h4>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <section class="pricing" id="pricing">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Выберите свой путь</span>
+                    <h2 class="section-title">Доступные <span class="gradient-text">тарифы</span></h2>
+                </div>
+                <div class="pricing__grid">
+                    <div class="pricing-card">
+                        <h3>Базовый</h3>
+                        <div class="price">5 990 сом <span>/ месяц</span></div>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Доступ ко всем видеоурокам</li>
+                            <li><i class="fas fa-check"></i> Чат с сокурсниками</li>
+                            <li><i class="fas fa-times"></i> Проверка ДЗ</li>
+                            <li><i class="fas fa-times"></i> Сертификат</li>
+                        </ul>
+                        <button class="btn btn-outline open-modal-btn">Выбрать</button>
+                    </div>
+                    <div class="pricing-card popular">
+                        <div class="popular-badge">🔥 Самый популярный</div>
+                        <h3>Стандарт</h3>
+                        <div class="price">12 900 сом <span>/ месяц</span></div>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Всё из Базового</li>
+                            <li><i class="fas fa-check"></i> Проверка ДЗ с разбором</li>
+                            <li><i class="fas fa-check"></i> Групповые созвоны</li>
+                            <li><i class="fas fa-check"></i> Сертификат</li>
+                        </ul>
+                        <button class="btn btn-primary open-modal-btn">Выбрать</button>
+                    </div>
+                    <div class="pricing-card">
+                        <h3>VIP</h3>
+                        <div class="price">24 900 сом <span>/ месяц</span></div>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Всё из Стандарта</li>
+                            <li><i class="fas fa-check"></i> Личный ментор</li>
+                            <li><i class="fas fa-check"></i> Карьерная консультация</li>
+                            <li><i class="fas fa-check"></i> Помощь с трудоустройством</li>
+                        </ul>
+                        <button class="btn btn-outline open-modal-btn">Выбрать</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Ответы на вопросы</span>
+                    <h2 class="section-title">Часто задаваемые <span class="gradient-text">вопросы</span></h2>
+                </div>
+                <div class="faq-accordion">
+                    <div class="faq-item">
+                        <div class="faq-question">Как долго длится курс? <i class="fas fa-chevron-down"></i></div>
+                        <div class="faq-answer">Курс рассчитан на 4 недели интенсивного обучения, но доступ к материалам остается навсегда. Вы можете проходить уроки в своем темпе, даже после официального окончания курса.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Есть ли рассрочка? <i class="fas fa-chevron-down"></i></div>
+                        <div class="faq-answer">Да, мы сотрудничаем с банками Кыргызстана, предоставляем беспроцентную рассрочку на 3, 6 или 12 месяцев. Подробности уточняйте у менеджера после оставления заявки.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Выдаете ли вы диплом? <i class="fas fa-chevron-down"></i></div>
+                        <div class="faq-answer">Да, после успешной защиты дипломного проекта вы получаете диплом государственного образца. Наши дипломы ценятся работодателями и котируются как в Кыргызстане, так и за рубежом.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Что если у меня не получится? <i class="fas fa-chevron-down"></i></div>
+                        <div class="faq-answer">Мы даем 100% гарантию возврата денег в течение первых 14 дней, если вы поймете, что курс вам не подходит. Также вы всегда можете обратиться к кураторам за дополнительной помощью.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Будет ли практика? <i class="fas fa-chevron-down"></i></div>
+                        <div class="faq-answer">80% курса — это практика. Каждый модуль заканчивается домашним заданием, а финальный проект — это полноценное приложение, которое вы добавите в портфолио.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="lead">
+            <div class="container">
+                <div class="lead__card">
+                    <h3>Скачай программу курса <span class="gradient-text">бесплатно</span></h3>
+                    <p>Полное описание модулей, бонусы и чек-лист студента в PDF</p>
+                    <form id="leadForm" class="lead__form">
+    <div class="lead__fields">
+        <input type="text" placeholder="Ваше имя" required>
+        <input type="email" placeholder="Email" required>
+    </div>
+    <button type="submit" class="btn btn-primary">Получить PDF <i class="fas fa-download"></i></button>
+</form>
+                    <small>Никакого спама, только полезные материалы</small>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal" id="callbackModal">
+        <div class="modal__content">
+            <div class="modal__header">
+                <h3>Оставить заявку</h3>
+                <button class="modal__close">&times;</button>
+            </div>
+            <form id="callbackForm">
+                <input type="text" placeholder="Ваше имя" required>
+                <input type="tel" placeholder="Номер телефона" required>
+                <input type="email" placeholder="Email">
+                <select required>
+                    <option value="">Выберите тариф</option>
+                    <option>Базовый</option>
+                    <option>Стандарт</option>
+                    <option>VIP</option>
+                </select>
+                <span style="display: block; height: 30px;"></span>
+                <button type="submit" class="btn btn-primary">Отправить заявку</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <div class="footer__logo">
+                    <i class="fas fa-graduation-cap"></i> AZMaster
+                    <p>Образование, которое меняет жизнь</p>
+                </div>
+                <div class="footer__social">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                </div>
+                <div class="footer__copy">
+                    © 2026 AZMaster. <br>Все права защищены.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
